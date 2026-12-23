@@ -6,6 +6,7 @@ The lessons that go with them: [aiconsulting.com.de](https://aiconsulting.com.de
 
 | Syllabus | Live example | Status |
 |---|---|---|
+| §1.1.1, §1.1.2 | [Rules or learning?](ch1-rules-or-learning.ipynb) (our own extra; Chapter 1 has no hands-on exercise) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nehasu19/ctai-v2-live-examples/blob/main/ch1-rules-or-learning.ipynb) |
 | §3.1.3 | [Create a machine learning model](01-create-an-ml-model.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nehasu19/ctai-v2-live-examples/blob/main/01-create-an-ml-model.ipynb) |
 | §3.2.2 | [Prepare the data for a model](02-prepare-the-data.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nehasu19/ctai-v2-live-examples/blob/main/02-prepare-the-data.ipynb) |
 | §3.3.2 | Measure how good a model is | Planned |
