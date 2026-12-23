@@ -6,7 +6,7 @@ The lessons that go with them: [aiconsulting.com.de](https://aiconsulting.com.de
 
 | Syllabus | Live example | Status |
 |---|---|---|
-| §3.1.3 | [Create a machine learning model](01-create-an-ml-model.ipynb) | Ready |
+| §3.1.3 | [Create a machine learning model](01-create-an-ml-model.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nehasu19/ctai-v2-live-examples/blob/main/01-create-an-ml-model.ipynb) |
 | §3.2.2 | Prepare the data for a model | Planned |
 | §3.3.2 | Measure how good a model is | Planned |
 | §3.3.3 | Compare models and datasets | Planned |
@@ -17,8 +17,8 @@ The lessons that go with them: [aiconsulting.com.de](https://aiconsulting.com.de
 
 ## How to run one
 
-1. Download the `.ipynb` file.
-2. Open [Google Colab](https://colab.research.google.com/), choose **Upload** and pick the file. You need a Google account.
+1. Click **Open in Colab** in the table above. It opens in your browser; you need a Google account to run it.
+2. Colab may warn that the notebook was not written by Google. You can read all the code before you run it.
 3. Click each code box and press **Shift + Enter**, from top to bottom.
 
 To run it on your own computer instead: `pip install notebook scikit-learn pandas matplotlib`, then `jupyter notebook`.
