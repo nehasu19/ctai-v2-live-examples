@@ -13,8 +13,15 @@ The lessons that go with them: [aiconsulting.com.de](https://aiconsulting.com.de
 | §3.3.3 | Compare models and datasets | Planned |
 | §3.4.2 | Build a simple perceptron | Planned |
 | §4.2.3 | Explore how an AI chatbot handles boundary value analysis | Planned |
-| §5.1.7 | Test the input data | Planned |
-| §6.1.6 | Metamorphic testing | Planned |
+| §5.1.7 | [Prepare the data for a model](02-prepare-the-data.ipynb) (same notebook as §3.2.2) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nehasu19/ctai-v2-live-examples/blob/main/02-prepare-the-data.ipynb) |
+| §6.1.6 | [Metamorphic testing with the practice bot](https://aiconsulting.com.de/ctai-v2/final-project.html#bot) | In your browser, free sign-in |
+
+## Also on the website
+
+No setup needed. Both need a free account.
+
+- [Practice bot](https://aiconsulting.com.de/ctai-v2/chapter-2.html#try-bot): a scripted shop chatbot with four hidden faults for you to find.
+- [Final project](https://aiconsulting.com.de/ctai-v2/final-project.html): test that chatbot in six steps, then decide whether to release it. Our own project, not part of the syllabus.
 
 ## How to run one
 
